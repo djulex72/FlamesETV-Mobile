@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Flames eTV brand. Overrides the OwnTV values that ship inside :core. -->
+    <string name="app_name" translatable="false">Flames eTV</string>
+    <color name="flames_icon_bg">#0A0B10</color>
+</resources>

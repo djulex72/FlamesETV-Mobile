@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="common_own_tv_user">بەکارهێنەری Flames eTV</string>
+    <string name="content_exit_owntv">دەرچوون لە Flames eTV؟</string>
+    <string name="content_storage_folder_fallback">بوخچەی داگرتنەکەت ئێستا بەردەست نییە، بۆیە داگرتنەکان لە بوخچەی تایبەتی Flames eTV پاشەکەوت دەکرێن تا دەگەڕێتەوە.</string>
+    <string name="content_epg_own_player">لێدەری Flames eTV</string>
+    <string name="update_ready">Flames eTV v<xliff:g id="available">%1$s</xliff:g> ئامادەیە (وەشانی ئێستات v<xliff:g id="current">%2$s</xliff:g>ـە).</string>
+    <string name="recovery_title">Flames eTV نەیتوانی بنکەدراوەکەی بکاتەوە</string>
+    <string name="auto_start_notification_text">Flames eTV کاتێک تەلەڤیزیۆنەکە هەڵدەستێتەوە دەکرێتەوە</string>
+    <string name="settings_recording_timers_inexact">ئەم ئامێرە ڕێگە بە Flames eTV نادات ئاگادارکەرەوەی ورد دابنێت, بۆیە لەوانەیە تۆمارکردن چەند خولەکێک درەنگ دەست پێ بکات. تۆمارکردن زووتر دەست پێ دەکات بۆ قەرەبووکردنەوەی ئەمە.</string>
+    <string name="recording_failed_drm">ئەم کەناڵە بە DRM-پارێزراوە, بۆیە دەکرێت سەیر بکرێت بەڵام تۆمار ناکرێت. ئەم پاراستنە لەلایەن دابینکەرەکەتەوەیە, نەک Flames eTV.</string>
+    <string name="sports_alerts_when_closed">ئاگادارکردنەوە کاتێک Flames eTV داخراوە</string>
+    <string name="sports_alerts_footnote">کاتێک Flames eTV داخراوە, ئاگادارکردنەوەکان زۆرجار لە ماوەی خولەکێکدا دەگەن. ئەگەر مۆبایلەکە ماوەیەکی زۆر بێجووڵە و بە شاشەی کوژاوە مابێتەوە, ڕەنگە Android تا نزیکەی 15 خولەک دوايان بخات. کارتی ئەنجامی ڕاستەوخۆ دوا ناکەوێت.</string>
+    <string name="sports_no_playlist_body">ئەنجامەکان, خشتەکان و ئاگادارکردنەوەکان بەبێ لیستی پەخشیش کار دەکەن. بە لیستی پەخشێک, Flames eTV هەموو ئەو کەناڵانە دەدۆزێتەوە کە ئەم یارییە پەخش دەکەن.</string>
+    <string name="sports_sport_buttons_description">وەرزشەکانی من: تەنها ئەوانەی هەڵتبژاردوون. هەموو وەرزشەکان: هەموو ئەو خولانەی Flames eTV دەیانناسێت, کە بارکردنیان کاتی زیاتر دەخایەنێت.</string>
+    <string name="player_trailer_blocked_title">ئەم ترەیلەرە ناتوانرێت’ لە Flames eTV پەخش بکرێت</string>
+    <string name="settings_proxy_description">هەموو هاتوچۆ و پەخشی Flames eTV لە ڕێگەی پرۆکسییەکی HTTP بنێرە.</string>
+    <string name="settings_metadata_clear_advanced_message">کلیلی API ی TMDB و ناونیشانی سێرڤەری خۆ-میوانداریت لەسەر ئەم ئامێرە دەسڕدرێنەوە، و Flames eTV دەگەڕێتەوە بۆ خزمەتگوزاری هاوبەشی ناوەکی بە بەشی ڕۆژانەی خۆی.</string>
+    <string name="settings_ffmpeg_audio_description">کراوە: ExoPlayer دەتوانێت ئەو دەنگانەش دیکۆد بکات کە ئامێرەکەت دیکۆدەری بۆ نییە، وەک DTS، TrueHD یان MP2. دیکۆدەرەکانی خودی ئامێر هێشتا یەکەمن. کوژاوە: ExoPlayer تەنها دیکۆدەری ئامێر بەکاردێنێت. mpv هەمیشە بە FFmpeg دیکۆد دەکات. گۆڕینی ئەمە Flames eTV دووبارە دەست پێدەکاتەوە.</string>
+    <string name="settings_ffmpeg_audio_restart_message">دیکۆدەری دەنگ دوای دووبارە دەستپێکردنەوەی Flames eTV دەگۆڕێت.</string>
+    <string name="settings_app_startup_description">Flames eTV لە کاتی دەستپێکردندا چی دەکاتەوە</string>
+    <string name="settings_auto_start_boot_description">کاتێک تیڤی دەکرێتەوە Flames eTV بکەرەوە</string>
+    <string name="settings_auto_start_wake_description">کاتێک تیڤی لە خەو بەخەبەر دێت Flames eTV بکەرەوە</string>
+    <string name="settings_restore_remote_description">لە هەر ئامێرێکدا کە وێبگەڕی هەبێت و لەسەر هەمان Wi-Fi بێت — تەلەفۆن، کۆمپیوتەر یان تیڤییەکی تر — QR سکان بکە (یان URL بکەرەوە)، ئەم PIN بنووسە، فایلی پاشەکەوتی Flames eTVـەکەت هەڵبژێرە و بینێرە. پاشان لێرە هەڵدەبژێریت چی بگەڕێنرێتەوە.</string>
+    <string name="settings_catchup_player_internal">لێدەری Flames eTV</string>
+    <string name="settings_sources_probe_warning">Many providers never say how many channels you may watch at the same time, so Flames eTV finds out by opening a few and seeing which ones survive. Anything playing now will stop, and this can take up to two minutes.</string>
+    <string name="settings_sources_probe_unknown">Flames eTV could not work out how many channels this provider allows.</string>
+    <string name="settings_dns_toggle_description">DNSی تایبەت بۆ Flames eTV و ExoPlayer بەکاربهێنە. mpv DNSی سیستەم بەکاردەهێنێت.</string>
+    <string name="settings_live_tune_timeout_description">If a live channel has shown no picture by this time, Flames eTV stops trying and tells you, instead of leaving a black screen while it works through every player it has. Never keeps trying, which can take well over a minute on a channel your provider has removed. Waits your provider asks for are not counted.</string>
+    <string name="settings_surround_forced_description">Surround — send Dolby/DTS to a real 5.1/7.1 receiver. If it goes silent or stutters, Flames eTV still falls back to stereo and tells you.</string>
+    <string name="settings_language_help_translate">Help translate Flames eTV into your language</string>
+    <string name="settings_language_contribution_description">Scan the QR code or open the link to choose any available language and contribute across all six Flames eTV translation components.</string>
+    <string name="settings_language_contribution_qr_description">QR code for the Flames eTV translation project overview</string>
+    <string name="local_sync_error_unreachable">This device could not be reached. On it, open Flames eTV → More → Local sync and turn Sync mode on. Both devices must be on the same Wi-Fi.</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> wants to sync with this device by itself whenever Flames eTV is open on both. Only what you allow on this device comes in, and either device can turn it off.</string>
+    <string name="local_auto_sync_listen_description">On: paired devices can auto-sync with this one whenever Flames eTV is open here. Off: only while Sync mode is on.</string>
+    <string name="settings_app_icon_summary">Color of the Flames eTV icon and logo</string>
+    <string name="settings_app_icon_sheet_mobile">How Flames eTV appears on your home screen. The app restarts once.</string>
+    <string name="app_icon_restart_title">Restart Flames eTV?</string>
+    <string name="app_icon_restart_message">You chose a new icon and logo. They take effect after Flames eTV restarts.</string>
+    <string name="settings_help_theme">Dark is what Flames eTV is designed for. System follows the TV’s own setting where it has one; Light suits a bright room.</string>
+    <string name="settings_help_fonts">The font used across Flames eTV, and how large text is drawn. Popups use the same font.</string>
+    <string name="settings_help_app_icon">The Flames eTV icon on your TV’s home screen. The launcher may take a moment to show the change.</string>
+    <string name="settings_help_brand_accent">The Flames eTV logo in the menu, About and setup shows its play triangle in your accent color. The icon on the home screen keeps its own colors.</string>
+    <string name="settings_help_startup">What Flames eTV shows when it starts: Home, the channel you watched last, your favorites, or a channel you pick.</string>
+    <string name="settings_help_update_startup">Looks for a new version each time Flames eTV starts and tells you when there is one. Nothing is installed without asking.</string>
+    <string name="settings_help_auto_start_boot">Opens Flames eTV by itself once the TV has started up, on the screen chosen in App startup. Android lets an app open by itself only when it may display over other apps, so turning this on opens that permission’s screen. Some TVs do not offer it, and then auto start cannot work there.</string>
+    <string name="settings_help_auto_start_wake">Opens Flames eTV each time the TV wakes from sleep, also when you woke it for another app. If App startup opens a channel, every wake-up starts that stream. While this is on, Flames eTV keeps a small background service with a silent notification. Like auto start on boot, it needs permission to display over other apps.</string>
+    <string name="settings_help_pip">Press Home or open another app while a video plays full screen or in the mini-player, and it keeps playing in a small window over the rest of the TV. Open Flames eTV again to bring it back full screen; close the window to stop playback. Multiview stays in Flames eTV.</string>
+    <string name="settings_language_system_help">Flames eTV follows the language of the TV (now <xliff:g id="language">%1$s</xliff:g>). Pick one below to use it in Flames eTV only.</string>
+    <string name="settings_language_pick_help">Use <xliff:g id="language">%1$s</xliff:g> in Flames eTV, whatever language the TV is set to.</string>
+    <string name="settings_help_bg_background">Stage draws Flames eTV’s own soft colors. Picture shows a picture of yours behind every screen. Plain is a flat dark fill.</string>
+    <string name="setup_disclaimer">Flames eTV تەنها لێدەرێکی میدیایە. هیچ کەناڵ، لیستی پەخش یان ناوەڕۆکێکی تێدا نییە. تۆ بەرپرسیاری زیادکردنی سەرچاوەکانی Xtream، M3U، Stalker یان Jellyfin ی خۆتی کە بە شێوەیەکی یاسایی دەستت پێیان دەگات.</string>
+    <string name="setup_set_up_owntv">ڕێکخستنی Flames eTV</string>
+    <string name="setup_sync_device_description">هەموو شتێک لە ئامێری Flames eTVی ترتەوە بە Wi-Fi کۆپی بکە</string>
+    <string name="setup_byo_source_description">Flames eTV لێدەرێکە — سەرچاوەی Xtream، M3U، Stalker یان Jellyfin ی خۆت بهێنە.</string>
+    <string name="companion_pin_page_title">Flames eTV — PIN بنووسە</string>
+    <string name="companion_add_page_title">Flames eTV — زیادکردنی سەرچاوە</string>
+    <string name="companion_saved_page_title">Flames eTV — نێردرا</string>
+    <string name="companion_edit_page_title">Flames eTV — دەستکاریکردنی سەرچاوە</string>
+    <string name="companion_backup_page_title">Flames eTV — گەڕاندنەوەی پاشەکەوت</string>
+    <string name="companion_backup_description">فایلێکی پاشەکەوتی Flames eTV هەڵبژێرە (.own، یان .jsonی کۆنتر) و ناردن دابگرە. دەگوازرێتەوە بۆ تیڤییەکە — ڕیمۆتەکە هەڵبگرە و لەوێ هەڵبژێرە چی بگەڕێنرێتەوە.</string>
+    <string name="companion_image_page_title">Flames eTV — وێنەی پاشبنەما</string>
+    <string name="companion_download_page_title">Flames eTV — داگرتنی پاشەکەوت</string>
+    <string name="companion_download_description">تیڤییەکەت فایلێکی پاشەکەوتی Flames eTVی ئامادە کردووە. دوگمەکە دابگرە بۆ پاشەکەوتکردنی لەسەر ئەم ئامێرە (owntv-backup.own). لە شوێنێکی پارێزراو بیهێڵەرەوە — دواتر دەتوانیت لێیەوە بیگەڕێنیتەوە.</string>
+    <string name="local_sync_browser_title">هاوکاتکردنی ناوخۆیی Flames eTV</string>
+    <string name="local_sync_browser_body">ئەم ناونیشانە بۆ ئەپی Flames eTVە لەسەر ئامێرە ترەکەت. لەوێ هاوکاتکردنی ناوخۆیی بکەرەوە و ئەم ئامێرە لە لیستەکە هەڵبژێرە.</string>
+    <string name="setup_welcome_title">بەخێربێیت بۆ Flames eTV</string>
+    <string name="setup_line_app_icon">Flames eTV چۆن لەسەر شاشەی سەرەکی تیڤییەکە دەردەکەوێت</string>
+    <string name="setup_line_app_icon_mobile">Flames eTV چۆن لەسەر شاشەی سەرەکی ئامێرەکەت دەردەکەوێت</string>
+</resources>

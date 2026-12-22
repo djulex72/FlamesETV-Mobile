@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="common_own_tv_user">Flames eTV ユーザー</string>
+    <string name="content_exit_owntv">Flames eTVを終了しますか？</string>
+    <string name="content_storage_folder_fallback">ダウンロードフォルダーは現在利用できません。戻るまで、ダウンロードは Flames eTV 専用のフォルダーに保存されます。</string>
+    <string name="content_epg_own_player">Flames eTVプレーヤー</string>
+    <string name="update_ready">Flames eTV v<xliff:g id="available">%1$s</xliff:g>のインストール準備ができました（現在のバージョン：v<xliff:g id="current">%2$s</xliff:g>）。</string>
+    <string name="recovery_title">Flames eTVはデータベースを開けませんでした</string>
+    <string name="auto_start_notification_text">テレビが復帰すると Flames eTV が開きます</string>
+    <string name="settings_recording_timers_inexact">この端末では Flames eTV が正確なアラームを設定できないため、録画が数分遅れて始まることがあります。その分だけ早めに開始します。</string>
+    <string name="recording_failed_drm">このチャンネルはDRMで保護されているため、視聴はできますが録画はできません。この保護はプロバイダーによるもので、Flames eTVによるものではありません。</string>
+    <string name="sports_alerts_when_closed">Flames eTV を閉じているときも通知</string>
+    <string name="sports_alerts_footnote">Flames eTV を閉じていても、通知は通常 1 分以内に届きます。画面を消したまま長時間置いていると、Android が最大 15 分ほど遅らせることがあります。ライブスコアカードは遅れません。</string>
+    <string name="sports_no_playlist_body">スコア、順位表、通知はプレイリストなしでも使えます。追加すると、Flames eTV がこの試合を放送するチャンネルをすべて見つけます。</string>
+    <string name="sports_sport_buttons_description">自分の競技：選んだものだけ。すべての競技：Flames eTV が知るすべてのリーグ（読み込みに時間がかかります）。</string>
+    <string name="player_trailer_blocked_title">この予告編は Flames eTV では再生できません</string>
+    <string name="settings_proxy_description">Flames eTVのすべての通信と再生をHTTPプロキシ経由で行います。</string>
+    <string name="settings_metadata_clear_advanced_message">TMDB APIキーと独自サーバーのアドレスがこの端末から削除され、Flames eTVは1日の利用枠がある内蔵の共有サービスに戻ります。</string>
+    <string name="settings_ffmpeg_audio_description">オン：ExoPlayer は、デバイスにデコーダーがない音声（DTS、TrueHD、MP2 など）もデコードできます。デバイス自身のデコーダーが引き続き優先されます。オフ：ExoPlayer はデバイスのデコーダーだけを使います。mpv は常に FFmpeg でデコードします。変更すると Flames eTV が再起動します。</string>
+    <string name="settings_ffmpeg_audio_restart_message">音声デコーダーは Flames eTV の再起動後に切り替わります。</string>
+    <string name="settings_app_startup_description">Flames eTVの起動時に開く画面</string>
+    <string name="settings_auto_start_boot_description">テレビの電源が入ったら Flames eTV を開きます</string>
+    <string name="settings_auto_start_wake_description">テレビがスリープから復帰したら Flames eTV を開きます</string>
+    <string name="settings_restore_remote_description">同じ Wi-Fi にあるブラウザー付きの任意の機器（スマホ、パソコン、別のテレビ）で QR を読み取る（または URL を開く）、この PIN を入力して Flames eTV のバックアップファイルを選んで送信します。復元する内容はここで選びます。</string>
+    <string name="settings_catchup_player_internal">Flames eTVプレーヤー</string>
+    <string name="settings_sources_probe_warning">同時に視聴できるチャンネル数を知らせないプロバイダーは少なくありません。そこで Flames eTV はいくつか実際に開き、どれが続くかを見て判断します。再生中のものはすべて停止し、最大で 2 分ほどかかります。</string>
+    <string name="settings_sources_probe_unknown">このプロバイダーが許可するチャンネル数を Flames eTV は特定できませんでした。</string>
+    <string name="settings_dns_toggle_description">Flames eTV と ExoPlayer でカスタム DNS を使います。mpv はシステムの DNS を使います。</string>
+    <string name="settings_live_tune_timeout_description">この時間までにライブチャンネルの映像が出ない場合、Flames eTV はすべてのプレーヤーを順に試して黒い画面を映し続ける代わりに、試行をやめてお知らせします。「しない」を選ぶと試行を続けるため、プロバイダーが削除したチャンネルでは 1 分をゆうに超えることがあります。プロバイダー側から求められた待ち時間は含みません。</string>
+    <string name="settings_surround_forced_description">サラウンド — Dolby/DTSを実際の5.1/7.1レシーバーに送信します。無音になったりカクついたりする場合は、Flames eTVはステレオに切り替えてその旨通知します。</string>
+    <string name="settings_language_help_translate">Flames eTVの翻訳に協力する</string>
+    <string name="settings_language_contribution_description">QRコードをスキャンするかリンクを開いて、利用可能な任意の言語を選択し、Flames eTVの6つの翻訳コンポーネントすべてに貢献できます。</string>
+    <string name="settings_language_contribution_qr_description">Flames eTVの翻訳プロジェクト概要のQRコード</string>
+    <string name="settings_auto_frame_rate_warning_description">このデバイスはAndroid <xliff:g id="android_version">%1$s</xliff:g>で動作しています。Android 12未満では、テレビがFlames eTVにスムーズに切り替え可能なリフレッシュレートを伝えられないため、レートを変更すると1〜2秒間画面が暗転する可能性があります。番組中に複数回発生することもあります。\n\nここではオートフレームレートをオフにしておくことをお勧めします。テレビが問題なく切り替えられる場合は、オンにして試してみてください。いつでも元に戻せます。</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">このデバイスはAndroid <xliff:g id="android_version">%1$s</xliff:g>で動作しています。Android 12未満では、デバイスがFlames eTVにスムーズに切り替え可能なリフレッシュレートを伝えられないため、レートを変更すると1〜2秒間画面が暗転する可能性があります。番組中に複数回発生することもあります。\n\nここではオートフレームレートをオフにしておくことをお勧めします。画面が問題なく切り替えられる場合は、オンにして試してみてください。いつでも元に戻せます。</string>
+    <string name="local_sync_error_unreachable">その端末に接続できませんでした。その端末で Flames eTV → その他 → ローカル同期 を開き、同期モードをオンにしてください。両方が同じ Wi-Fi に接続している必要があります。</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> は、両方で Flames eTV が開いているときにこの端末と自動で同期しようとしています。この端末で許可したものだけが入り、どちらの端末からでもオフにできます。</string>
+    <string name="local_auto_sync_listen_description">オン：ここで Flames eTV が開いていれば、ペアリング済みの端末がこの端末と同期できます。オフ：同期モードがオンのときのみ。</string>
+    <string name="settings_app_icon_summary">Flames eTVのアイコンとロゴの色</string>
+    <string name="settings_app_icon_sheet_mobile">ホーム画面での Flames eTV の見え方。アプリが一度再起動します。</string>
+    <string name="app_icon_restart_title">Flames eTVを再起動しますか？</string>
+    <string name="app_icon_restart_message">新しいアイコンとロゴを選択しました。Flames eTVの再起動後に反映されます。</string>
+    <string name="settings_help_theme">Flames eTV はダーク向けに設計されています。システムはテレビ本体の設定があればそれに従い、ライトは明るい部屋に向いています。</string>
+    <string name="settings_help_fonts">Flames eTV 全体で使うフォントと文字の大きさです。ポップアップも同じフォントを使います。</string>
+    <string name="settings_help_app_icon">テレビのホーム画面にある Flames eTV のアイコンです。ランチャーに反映されるまで少し時間がかかることがあります。</string>
+    <string name="settings_help_brand_accent">メニュー、「情報」、セットアップの Flames eTV ロゴの再生三角形がアクセントカラーになります。ホーム画面のアイコンは元の色のままです。</string>
+    <string name="settings_help_startup">Flames eTV の起動時に表示するもの：ホーム、最後に見たチャンネル、お気に入り、または選んだチャンネル。</string>
+    <string name="settings_help_update_startup">Flames eTV の起動ごとに新しいバージョンを探し、あれば知らせます。確認なしにインストールされることはありません。</string>
+    <string name="settings_help_auto_start_boot">テレビの起動が終わると、アプリ起動時で選んだ画面で Flames eTV を自動で開きます。Android では、他のアプリの上に重ねて表示できるアプリしか自分で開けないため、オンにするとその権限の画面が開きます。この権限がないテレビでは自動起動は使えません。</string>
+    <string name="settings_help_auto_start_wake">テレビがスリープから復帰するたびに Flames eTV を開きます。別のアプリのために復帰させた場合も同じです。アプリ起動時でチャンネルを開く設定にしていると、復帰のたびにそのストリームが始まります。オンの間は、Flames eTV が音の出ない通知とともに小さなバックグラウンドサービスを動かします。起動時の自動起動と同じく、他のアプリの上に重ねて表示する権限が必要です。</string>
+    <string name="settings_help_pip">全画面またはミニプレーヤーで動画を再生中にホームを押すか別のアプリを開くと、テレビの他の画面の上に小さなウィンドウで再生が続きます。Flames eTV をもう一度開くと全画面に戻り、ウィンドウを閉じると再生が止まります。マルチビューは Flames eTV の中だけです。</string>
+    <string name="settings_language_system_help">Flames eTV はテレビの言語（現在は <xliff:g id="language">%1$s</xliff:g>）に従います。Flames eTV だけで使う言語を下から選んでください。</string>
+    <string name="settings_language_pick_help">テレビの言語に関係なく、Flames eTV で <xliff:g id="language">%1$s</xliff:g> を使います。</string>
+    <string name="settings_help_bg_background">Stage は Flames eTV 独自のやわらかな色を表示します。画像はすべての画面の後ろに自分の画像を表示します。無地は平らな暗い塗りです。</string>
+    <string name="setup_disclaimer">Flames eTVはメディアプレーヤーにすぎません。チャンネル、プレイリスト、コンテンツは一切含まれていません。合法的にアクセスできるご自身のXtream、M3U、Stalker、またはJellyfinソースを追加する責任はユーザーにあります。</string>
+    <string name="setup_set_up_owntv">Flames eTVをセットアップ</string>
+    <string name="setup_sync_device_description">Wi-Fi 経由でもう一方の Flames eTV 端末からすべてをコピーします</string>
+    <string name="setup_byo_source_description">Flames eTVはプレーヤーです。ご自身のXtream、M3U、Stalker、またはJellyfinソースを追加してください。</string>
+    <string name="companion_pin_page_title">Flames eTV — PINを入力</string>
+    <string name="companion_add_page_title">Flames eTV — ソースを追加</string>
+    <string name="companion_saved_page_title">Flames eTV — 送信完了</string>
+    <string name="companion_edit_page_title">Flames eTV — ソースを編集</string>
+    <string name="companion_backup_page_title">Flames eTV — バックアップを復元</string>
+    <string name="companion_backup_description">Flames eTVのバックアップファイル（.ownまたは旧形式の.json）を選択し、［送信］を押してください。TVに転送されたら、リモコンを手に取り、TV側で復元する項目を選択してください。</string>
+    <string name="companion_image_page_title">Flames eTV — 背景画像</string>
+    <string name="companion_download_page_title">Flames eTV — バックアップをダウンロード</string>
+    <string name="companion_download_description">テレビでFlames eTVのバックアップファイルを準備しました。ボタンをタップして、このデバイスに保存してください（owntv-backup.own）。後で復元できるよう、安全な場所に保管してください。</string>
+    <string name="local_sync_browser_title">Flames eTV ローカル同期</string>
+    <string name="local_sync_browser_body">このアドレスは、もう一方の端末の Flames eTV アプリ用です。そちらでローカル同期を開き、一覧からこの端末を選んでください。</string>
+    <string name="setup_welcome_title">Flames eTV へようこそ</string>
+    <string name="setup_line_app_icon">テレビのホーム画面での Flames eTV の見え方</string>
+    <string name="setup_line_app_icon_mobile">ホーム画面での Flames eTV の見え方</string>
+</resources>
