@@ -23,6 +23,8 @@ All other parts come from OwnTV Mobile and its core libraries, unchanged.
 
 Download the latest APK: [FlamesETV-Mobile.apk](https://github.com/djulex72/FlamesETV-Mobile/releases/latest/download/FlamesETV-Mobile.apk) and open it on your phone or tablet (allow installs from unknown sources if asked).
 
+On a device with the Downloader app (for example an Android TV box) you can enter the code **7520440** instead.
+
 ## Movie and series posters (TMDB key)
 
 Posters and descriptions come from TMDB. The app does not include a TMDB key, so each user adds their own free key once:
